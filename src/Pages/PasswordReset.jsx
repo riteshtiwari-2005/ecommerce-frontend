@@ -6,7 +6,6 @@ import { toast } from "react-toastify";
 
 const PasswordReset = () => {
   const [email, setEmail] = useState("");
-  const [otp, setOtp] = useState("");
   const [token, setToken] = useState("");
   const [step, setStep] = useState(1);
   const [newPassword, setNewPassword] = useState("");
@@ -42,11 +41,15 @@ const PasswordReset = () => {
       return;
     }
 
+    if (!token) {
+      toast.error("Reset token missing. Please use the link from your email.");
+      return;
+    }
+
     try {
-      const tokenToUse = token || otp;
       await publicRequest.post("/auth/reset-password", {
         email,
-        token: tokenToUse,
+        token,
         newPassword,
       });
 

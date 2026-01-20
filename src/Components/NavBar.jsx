@@ -21,7 +21,6 @@ const NavBar = ({onOpenCart}) => {
   const isLogged = useSelector((state) => state.auth.isLoggedIn);
   const userImg = useSelector((state) => state.auth.img);
   const name = useSelector((state) => state.auth.name);
-  const userType = useSelector((state) => state.auth.type);
   const cartItemsRedux = useSelector((state) => state.cart.items);
   const numberOfItems = cartItemsRedux.reduce((currNumber, item) => {
     return currNumber + item.amount;

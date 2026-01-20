@@ -41,7 +41,6 @@ const EditProfile = () => {
   };
 
   const handleSave = async (field, value, file) => {
-    setLoading(true);
     try {
       let uploadedUrl = profile.img;
       if (file) {
@@ -82,8 +81,6 @@ const EditProfile = () => {
     } catch (err) {
       console.error(err);
       toast.error(err?.response?.data?.error || "Failed to update profile");
-    } finally {
-      setLoading(false);
     }
   };
 

@@ -1,7 +1,7 @@
 import axios from "axios";
 
 // Use environment variable set in development or fallback to local backend
-const BASE_URL = process.env.REACT_APP_API_URL || "http://localhost:5002/api/";
+const BASE_URL = "https://ecommercebackend-gw5p.onrender.com/api/";
 // const TOKEN =
 //   JSON.parse(JSON.parse(localStorage.getItem("persist:root")).user).currentUser
 //     .accessToken || "";
