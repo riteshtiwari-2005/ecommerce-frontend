@@ -12,7 +12,7 @@ const EditProfile = () => {
   const authUserId = localStorage.getItem("userId");
   const token = localStorage.getItem("token");
 
-  const [loading, setLoading] = useState(false);
+  // const [loading, setLoading] = useState(false);
   const [profile, setProfile] = useState({});
   const [modalOpen, setModalOpen] = useState(false);
   const [editingField, setEditingField] = useState(null);
